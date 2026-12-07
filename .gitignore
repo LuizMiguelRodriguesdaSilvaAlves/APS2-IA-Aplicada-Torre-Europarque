@@ -17,7 +17,7 @@ Thumbs.db
 *.log
 .vscode/
 
-# Regenerable outputs produced by src.gerar_resultados
-resultados/*.png
-resultados/*.ttl
-resultados/resultados_execucao.json
+# Regenerable outputs produced by src.generate_results
+results/*.png
+results/*.ttl
+results/execution_results.json
