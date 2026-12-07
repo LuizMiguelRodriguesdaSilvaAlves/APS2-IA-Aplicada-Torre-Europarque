@@ -1,9 +1,9 @@
 name: Python tests
 on:
   push:
-    branches: [main]
+    branches: [main, english]
   pull_request:
-    branches: [main]
+    branches: [main, english]
 jobs:
   tests:
     runs-on: ubuntu-latest
