@@ -1,3 +1,5 @@
+**English version:** [Read the full repository in English](https://github.com/LuizMiguelRodriguesdaSilvaAlves/APS2-IA-Aplicada-Torre-Europarque/tree/english)
+
 # Canteiro Inteligente — IA e Otimização para Planejamento de Obras
 
 [![Testes](https://github.com/LuizMiguelRodriguesdaSilvaAlves/APS2-IA-Aplicada-Torre-Europarque/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/LuizMiguelRodriguesdaSilvaAlves/APS2-IA-Aplicada-Torre-Europarque/actions/workflows/tests.yml)
