@@ -1,0 +1,36 @@
+{
+  "status": "partial_local_validation",
+  "stage1_astar": {"edge_distance": 14, "obstacles_respected": true},
+  "stage1_fleet": {
+    "exhaustive_enumeration_reference": {
+      "units_A": 2, "units_B": 0, "units_C": 2,
+      "capacity_tons_per_day": 450, "cost_brl_per_day": 2900
+    },
+    "pulp_confirmation": "pending_in_colab"
+  },
+  "stage2_route": {
+    "exact_benchmark": {
+      "fitness": 23.068520619853317,
+      "route": ["Block 1", "Block 2", "Block 3", "Block 6", "Block 5", "Block 4"],
+      "distance_units": 23.068520619853317, "load_tons": 108.0,
+      "overload_tons": 0.0, "permutations_checked": 720
+    },
+    "total_demand_tons": 108.0, "truck_capacity_tons": 120,
+    "deap_execution": "pending_in_colab"
+  },
+  "stage2_simpy": {
+    "M1_minutes": 5, "M2_minutes": 7, "duration_minutes": 300,
+    "hypothetical_arrival_interval_minutes": 4,
+    "predicted_bottleneck": "Pump M2", "simpy_execution": "pending_in_colab"
+  },
+  "stage3_rdf": {
+    "triples": 35,
+    "supplier_query": [
+      {"material": "Steel CA-50", "supplier": "Simulated steel supplier"},
+      {"material": "Concrete FCK 30", "supplier": "Simulated concrete supplier"}
+    ]
+  },
+  "stage4_mlp": {"synthetic_holdout_accuracy": 1.0, "final_loss": 0.005172657405919243},
+  "stage5_fuzzy": {"scikit_fuzzy_execution": "pending_in_colab"},
+  "note": "Costs, coordinates/demands, telemetry, and suppliers are synthetic. Pending values have not been fabricated."
+}
