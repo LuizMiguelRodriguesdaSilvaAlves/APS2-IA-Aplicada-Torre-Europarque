@@ -1,22 +1,22 @@
-# Dados e premissas
+# Data and assumptions
 
-Este repositório não contém uma base operacional da construtora nem medições de uma obra real. Os valores usados pelos modelos foram escolhidos para compor um cenário didático reproduzível.
+This repository does not contain an operational database from a construction company or measurements from a real construction site. The values used by the models were selected to build a reproducible educational scenario.
 
-## Dados definidos pelo cenário
+## Scenario-defined data
 
-- dimensões da malha, obstáculos, origem e destino;
-- demanda mínima de capacidade da frota;
-- quantidade de blocos, capacidade máxima do caminhão e tempos de serviço M1/M2;
-- universos de discurso das variáveis fuzzy;
-- quantidade e significado das variáveis e classes da MLP.
+- grid dimensions, obstacles, start, and destination;
+- minimum fleet capacity demand;
+- number of construction blocks, truck capacity, and M1/M2 service times;
+- universes of discourse for fuzzy variables;
+- number and meaning of the MLP input features and classes.
 
-## Dados sintéticos definidos na implementação
+## Synthetic data defined in the implementation
 
-- custos, capacidades e disponibilidade dos tipos de mini-carregadeira;
-- coordenadas e demandas individuais dos blocos;
-- intervalo de chegada de lotes na simulação;
-- fornecedores e atributos do grafo RDF;
-- telemetria artificial usada para treinamento e teste da MLP;
-- funções de pertinência, regras e consequentes dos controladores fuzzy.
+- costs, capacities, and availability of the skid-steer loader types;
+- individual coordinates and demands of the construction blocks;
+- load arrival intervals in the simulation;
+- suppliers and attributes in the RDF graph;
+- artificial telemetry used to train and test the MLP;
+- membership functions, rules, and consequents of the fuzzy controllers.
 
-As referências textuais a SINAPI/CUB são ilustrativas. Não há integração, consulta ou validação com essas bases comerciais. Consulte [decisoes_e_premissas.md](../docs/decisoes_e_premissas.md) para ver os parâmetros e as limitações completos.
+Textual references to SINAPI/CUB are illustrative. There is no integration with, query to, or validation against those commercial databases. See [assumptions-and-decisions.md](../docs/assumptions-and-decisions.md) for the complete parameters and limitations.
