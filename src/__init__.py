@@ -1,1 +1,1 @@
-"""Solucoes da APS 2 - Inteligencia Artificial Aplicada."""
+"""Smart construction site: applied artificial intelligence prototypes."""
